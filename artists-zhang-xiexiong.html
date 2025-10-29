@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icon CSS -->
+    <link href="assets/css/bootstrap-icons.css" rel="stylesheet">
+    <!-- Swiper slider CSS -->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <!--Nice Select CSS -->
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/jquery.fancybox.min.css">
+    <!-- BoxIcon  CSS -->
+    <link href="assets/css/boxicons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Title -->
+    <title>Zhang Xiexiong — Artist | The Han Collection</title>
+    <link rel="icon" href="assets/img/fav-icon.svg" type="image/gif" sizes="20x20">
+</head>
+
+<body id="body">
+
+    <div class="tt-style-switch d-lg-flex d-none">
+        <span class="dark">Dark</span>
+        <span class="light">Light</span>
+    </div>
+
+    <!-- scroll top start -->
+    <div class="circle-container">
+        <svg class="circle-progress svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+                style="transition: stroke-dashoffset 10ms linear 0s; stroke-dasharray: 307.919; stroke-dashoffset: 256.939;">
+            </path>
+        </svg>
+    </div>
+    <!-- scroll top end -->
+
+    <!-- Header Start -->
+    <!-- Reuse the same header as the template for navigation -->
+    <div class="topbar">
+        <div class="container">
+            <div class="topbar-wrap">
+                <div class="header-logo">
+                    <a href="index.html">
+                        <img alt="image" class="img-fluid light" src="assets/img/header-logo.svg">
+                        <img alt="image" class="img-fluid dark" src="assets/img/header-logo-white.svg">
+                    </a>
+                </div>
+                <div class="search-area">
+                    <form>
+                        <div class="form-inner">
+                            <input type="text" placeholder="Search your product here">
+                            <button type="submit">
+                                <svg width="17" height="17" viewBox="0 0 17 17" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M7.20349 0.448242C5.41514 0.45124 3.70089 1.16299 2.43633 2.42755C1.17178 3.6921 0.460029 5.40635 0.457031 7.1947C0.458526 8.98456 1.16943 10.7008 2.43399 11.9675C3.69855 13.2342 5.41364 13.948 7.20349 13.9525C8.79089 13.9525 10.2536 13.3941 11.4101 12.47L15.0578 16.1179C15.2002 16.2503 15.3882 16.3223 15.5825 16.3189C15.7768 16.3155 15.9622 16.2369 16.0998 16.0997C16.2374 15.9625 16.3165 15.7773 16.3204 15.583C16.3243 15.3887 16.2528 15.2005 16.1208 15.0578L12.4731 11.407C13.4325 10.2138 13.9556 8.72863 13.9556 7.19753C13.9556 3.47848 10.9225 0.448242 7.20349 0.448242ZM7.20349 1.9506C10.1118 1.9506 12.4533 4.28919 12.4533 7.1947C12.4533 10.1002 10.1118 12.453 7.20349 12.453C4.29514 12.453 1.95656 10.1087 1.95656 7.20037C1.95656 4.29202 4.29514 1.9506 7.20349 1.9506Z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <div class="topbar-right">
+                    <div class="language-area">
+                        <div class="language-btn">
+                            <svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <g>
+                                    <path d="M17.5234 3.41852C17.5044 3.38925 17.4807 3.36337 17.4531 3.34196C16.5167 2.28999 15.3683 1.4481 14.0834 0.871604C12.7984 0.295111 11.406 -0.00292969 9.99766 -0.00292969C8.58931 -0.00292969 7.1969 0.295111 5.91195 0.871604C4.62699 1.4481 3.47858 2.28999 2.54219 3.34196C2.51602 3.36269 2.49334 3.38748 2.47501 3.41539V3.42321C1.21087 4.86932 0.389958 6.6489 0.110399 8.54919C-0.16916 10.4495 0.104467 12.3901 0.898569 14.139C1.69267 15.8879 2.97364 17.3711 4.58835 18.4113C6.20305 19.4515 8.08317 20.0047 10.0039 20.0047C11.9247 20.0047 13.8048 19.4515 15.4195 18.4113C17.0342 17.3711 18.3152 15.8879 19.1093 14.139C19.9034 12.3901 20.177 10.4495 19.8974 8.54919C19.6179 6.6489 18.797 4.86932 17.5328 3.42321L17.5234 3.41852Z" />
+                                </g>
+                            </svg>
+                            <span>English
+                                <svg width="8" height="5" viewBox="0 0 8 5" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M8 0L4.04119 5L0 0" />
+                                </svg>
+                            </span>
+                        </div>
+                        <ul class="language-list">
+                            <li><a href="#">English</a></li>
+                            <li><a href="#">Deutsch</a></li>
+                            <li><a href="#">Svenska</a></li>
+                            <li><a href="#">اردو</a></li>
+                            <li><a href="#">عربي</a></li>
+                            <li><a href="#">Nederlands</a></li>
+                        </ul>
+                    </div>
+                    <a href="wishlist.html" class="wishlist-btn">
+                        <svg width="18" height="16" viewBox="0 0 18 16" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8.99937 15.3808C8.75721 15.3814 8.51732 15.334 8.29357 15.2413C8.06983 15.1487 7.86666 15.0126 7.69581 14.841L1.73259 8.87756C0.847175 7.99214 0.359375 6.81494 0.359375 5.5625V5.48924C0.359375 4.2368 0.847175 3.05942 1.73259 2.17418C2.61801 1.28894 3.79557 0.800781 5.04747 0.800781H5.12127C6.37317 0.800781 7.55073 1.28858 8.43615 2.174L8.99937 2.73722L9.5626 2.174C10.448 1.28858 11.6256 0.800781 12.8775 0.800781H12.9513C14.2032 0.800781 15.3807 1.28858 16.2662 2.174C17.1516 3.05942 17.6394 4.23662 17.6394 5.48906V5.56232C17.6394 6.81476 17.1516 7.99214 16.2662 8.87738L10.3029 14.8408C10.1321 15.0125 9.92896 15.1486 9.70521 15.2413C9.48147 15.334 9.24156 15.3814 8.99937 15.3808Z" />
+                        </svg>
+                    </a>
+                    <a href="dashboard.html" class="header-btn btn-hover">
+                        <svg width="14" height="14" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
+                            <g>
+                                <path d="M7.7479 6.74386C8.67435 6.74386 9.47651 6.41155 10.1321 5.75593C10.7875 5.10045 11.1199 4.2984 11.1199 3.37183C11.1199 2.44554 10.7876 1.64341 10.132 0.987682C9.4764 0.332281 8.67425 0 7.7479 0C6.8213 0 6.01923 0.332281 5.36374 0.987791C4.70826 1.6433 4.37584 2.44546 4.37584 3.37183C4.37584 4.2984 4.70823 5.10056 5.36377 5.75607C6.01947 6.41147 6.82163 6.74386 7.74787 6.74386H7.7479Z" />
+                            </g>
+                        </svg>
+                        <span>My Account</span>
+                        <strong></strong>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <header class="header-area style-1">
+        <div class="container d-flex flex-nowrap align-items-center justify-content-between">
+            <div class="header-logo d-lg-none d-block">
+                <a href="index.html">
+                    <img alt="image" class="img-fluid light" src="assets/img/header-logo.svg">
+                    <img alt="image" class="img-fluid dark" src="assets/img/header-logo-white.svg">
+                </a>
+            </div>
+            <div class="main-menu">
+                <div class="mobile-logo-area d-lg-none d-flex justify-content-center">
+                    <a href="index.html" class="mobile-logo-wrap">
+                        <img alt="image" class="img-fluid light" src="assets/img/header-logo.svg">
+                        <img alt="image" class="img-fluid dark" src="assets/img/header-logo-white.svg">
+                    </a>
+                </div>
+                <!-- For brevity the full menu markup is not duplicated here but the template's header/menu will be used in production. -->
+            </div>
+            <div class="nav-right">
+                <div class="dark-light-switch d-lg-none d-block">
+                    <i class="bi bi-brightness-low-fill"></i>
+                </div>
+                <div class="sidebar-button mobile-menu-btn">
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Breadcrumb section for Zhang Xiexiong -->
+    <div class="breadcrumb-section"
+        style="background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.28)), url(assets/img/inner-page/breadcrumb-image.jpg);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 d-flex mb-70">
+                    <div class="top-content style-2">
+                        <ul>
+                            <li>
+                                <a href="index.html">
+                                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1.125 5.99955L5.602 1.52205C5.822 1.30255 6.178 1.30255 6.3975 1.52205L10.875 5.99955M2.25 4.87455V9.93705C2.25 10.2475 2.502 10.4995 2.8125 10.4995H4.875V8.06205C4.875 7.75155 5.127 7.49955 5.4375 7.49955H6.5625C6.873 7.49955 7.125 7.75155 7.125 8.06205V10.4995H9.1875C9.498 10.4995 9.75 10.2475 9.75 9.93705V4.87455M4.125 10.4995H8.25" stroke="white" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>Artists</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumb-wrapper">
+                        <div class="row gy-4">
+                            <div class="col-lg-7 d-flex align-items-center">
+                                <div class="artist-info">
+                                    <h1>Zhang Xiexiong</h1>
+                                    <p>Born in 1977 in Fujian Province. Zhang Xiexiong is one of the most talented young oil painters in China. Like many emerging young artists he began painting at an early age, and learned from his father.
+                                    <br><br>
+                                    Zhang graduated from Fujian Teaching Education University (Oil Painting College) in 1999 after studying for four years. He has since traveled to Russia to study and earn a degree.
+                                    <br><br>
+                                    His paintings represent Chinese social customs and traditions in realism-style. His oil paints have gained a reputation both in China and out of China. They are collected by government organizations and individual collectors.
+                                    <br><br>
+                                    Zhang Xiexiong has a natural gift of painting and is exceptional in painting many styles including those of the Great Masters. Zhang Xiexiong’s specialty is to paint from the Old Masters of Europe, portraits and landscape. He uses photographs to initiate all kinds of paintings.</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-5 d-flex justify-content-lg-end">
+                                <div class="artist-image">
+                                    <img src="http://www.thehancollection.com/images/Zhang_Xiexiong.jpg" alt="Zhang Xiexiong">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb section ends here -->
+
+    <!-- main content: tabs for Artworks / Biography / Awards -->
+    <div class="auction-card-sidebar-section pt-120 mb-120">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-xl-3  order-xl-1 order-2">
+                    <div class="sidebar-area">
+                        <div class="single-widgets widget_search mb-50">
+                            <form>
+                                <div class="wp-block-search__inside-wrapper ">
+                                    <input type="search" id="wp-block-search__input-1" class="wp-block-search__input"
+                                        name="s" value="" placeholder="Search Artist" required="">
+                                    <button type="submit" class="wp-block-search__button">
+                                        <svg width="16" height="16" viewBox="0 0 16 16"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M11.7425 10.3418C12.7107 9.0205 13.1444 7.38236 12.9567 5.75508C12.769 4.1278 11.9739 2.63139 10.7303 1.56522C9.48666 0.49905 7.88635 -0.0582469 6.2495 0.0048239C4.61265 0.0678947 3.05997 0.746681 1.90209 1.90538C0.744221 3.06409 0.0665459 4.61725 0.00464636 6.25415C-0.0572531 7.89104 0.501188 9.49095 1.56825 10.7338C2.63531 11.9766 4.13229 12.7707 5.7597 12.9572C7.38711 13.1438 9.02494 12.7089 10.3455 11.7397H10.3445C10.3745 11.7797 10.4065 11.8177 10.4425 11.8547L14.2924 15.7046C14.4799 15.8922 14.7342 15.9977 14.9995 15.9977C15.2647 15.9978 15.5192 15.8926 15.7068 15.7051C15.8944 15.5176 15.9999 15.2632 16 14.9979C16.0001 14.7327 15.8948 14.4782 15.7073 14.2906L11.8575 10.4408C11.8217 10.4046 11.7833 10.3711 11.7425 10.3408V10.3418Z" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-9 order-xl-2 order-1">
+                    <div class="right-content">
+                        <div class="row mb-35">
+                            <div class="nav-area">
+                                <div class="col-lg-12 d-flex justify-content-center">
+                                    <ul class="nav nav-tabs2" id="myTab5" role="tablist">
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link active" id="artworks-tab" data-bs-toggle="tab"
+                                                data-bs-target="#artworks" type="button" role="tab"
+                                                aria-controls="artworks" aria-selected="false" tabindex="-1">Artworks</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="biography-tab" data-bs-toggle="tab"
+                                                data-bs-target="#biography" type="button" role="tab"
+                                                aria-controls="biography" aria-selected="false" tabindex="-1">Biography</button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link" id="awards-tab" data-bs-toggle="tab"
+                                                data-bs-target="#awards" type="button" role="tab" aria-controls="awards"
+                                                aria-selected="false" tabindex="-1">Awards</button>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row ">
+                            <div class="col-lg-12">
+                                <div class="tab-content" id="myTabContent5">
+                                    <div class="tab-pane fade show active" id="artworks" role="tabpanel">
+                                        <div class="row justify-content-center gy-4">
+                                            <div class="col-lg-4 col-md-6">
+                                                <div class="auction-card sidebar-card">
+                                                    <div class="auction-card-img-wrap">
+                                                        <a href="general-art-details.html" class="card-img">
+                                                            <img src="assets/img/inner-page/sidebar-image.png" alt="Artwork">
+                                                        </a>
+                                                    </div>
+                                                    <div class="auction-card-content">
+                                                        <h6><a href="auction-details.html">Untitled (example)</a></h6>
+                                                        <ul>
+                                                            <li><span>Artist : </span>Zhang Xiexiong</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="tab-pane" id="biography" role="tabpanel">
+                                        <div class="row">
+                                            <div class="col-lg-8">
+                                                <div class="biography-section">
+                                                    <p class="biography-top-text">Biography of Zhang Xiexiong</p>
+                                                    <div class="biography-card">
+                                                        <h4>Background</h4>
+                                                        <p>Born in 1977 in Fujian Province. Zhang Xiexiong began painting at an early age and learned from his father. He graduated from Fujian Teaching Education University (Oil Painting College) in 1999 after four years of study and later traveled to Russia to continue his studies and earn a degree.</p>
+                                                    </div>
+                                                    <div class="biography-card">
+                                                        <h4>Style and Subjects</h4>
+                                                        <p>Zhang paints Chinese social customs and traditions in a realism style. His oils have earned recognition both inside China and internationally; his works are in government collections and private collections alike. He is skilled at painting in many styles, including approaches inspired by the Old Masters of Europe, portraits, and landscapes. Zhang often uses photographs as the starting point for his compositions.</p>
+                                                    </div>
+                                                    <div class="biography-card">
+                                                        <h4>Notable</h4>
+                                                        <p>Zhang Xiexiong has a natural gift for painting and is noted for his technical ability and range across subjects and styles.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-4">
+                                                <div class="biography-right-section">
+                                                    <div class="biography-right-content">
+                                                        <h6>Nationality</h6>
+                                                        <p>Chinese</p>
+                                                    </div>
+                                                    <div class="biography-right-content">
+                                                        <h6>Specialty</h6>
+                                                        <p>Realism, Portraits, Landscapes, Old Masters techniques</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="tab-pane" id="awards" role="tabpanel">
+                                        <div class="awards-section">
+                                            <p>No specific awards listed. (You can add awards or exhibitions here.)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer (reuse template footer) -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-menu-wrap">
+                <div class="row gy-5">
+                    <div class="col-lg-4 col-md-6 col-sm-8">
+                        <div class="footer-content-area">
+                            <a href="index.html" class="footer-logo">
+                                <img src="assets/img/footer-logo.svg" alt="">
+                            </a>
+                            <p>An Art Action Company typically operates in the space of live art, performance, and social practice, often combining elements of activism and community engagement.</p>
+                            <ul class="social-list">
+                                <li>
+                                    <a href="https://www.facebook.com/">
+                                        <i class="bi bi-facebook"></i>
+                                        <span>Facebook</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.instagram.com/">
+                                        <i class="bi bi-instagram"></i>
+                                        <span>Instagram</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.linkedin.com/">
+                                        <i class="bi bi-linkedin"></i>
+                                        <span>LinkedIn</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://twitter.com/">
+                                        <i class="bi bi-twitter-x"></i>
+                                        <span>Twitter</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-4 d-flex justify-content-lg-end justify-content-md-center justify-content-sm-end">
+                        <div class="footer-widget">
+                            <div class="widget-title">
+                                <h5>Menu</h5>
+                            </div>
+                            <ul class="widget-list">
+                                <li><a href="artists-portfolio.html">Artists Portfolio</a></li>
+                                <li><a href="general-art-details.html">Art Catalog</a></li>
+                                <li><a href="#">Departments</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-5 d-flex justify-content-md-end">
+                        <div class="footer-widget">
+                            <div class="widget-title">
+                                <h5>Resources</h5>
+                            </div>
+                            <ul class="widget-list">
+                                <li><a href="auction-grid.html">Blog</a></li>
+                                <li><a href="about.html">About us</a></li>
+                                <li><a href="how-to-bid.html">How to bid</a></li>
+                                <li><a href="how-to-sell.html">How to sell</a></li>
+                                <li><a href="faq.html">F.A.Q</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-7 d-flex justify-content-lg-end justify-content-md-center justify-content-sm-end">
+                        <div class="newsletter-and-payment-area">
+                            <h4>For Exclusive Art Updates Join Our Newsletter!</h4>
+                            <form>
+                                <div class="form-inner">
+                                    <input type="email" placeholder="Email Address">
+                                    <button type="submit"><i class="bi bi-arrow-right"></i></button>
+                                </div>
+                            </form>
+                            <div class="payment-area">
+                                <h6>Secured Payment Gateways</h6>
+                                <ul class="payment-options">
+                                    <li><img src="assets/img/home1/icon/visa.svg" alt=""></li>
+                                    <li><img src="assets/img/home1/icon/master-card.svg" alt=""></li>
+                                    <li><img src="assets/img/home1/icon/american-express.svg" alt=""></li>
+                                    <li><img src="assets/img/home1/icon/maestro.svg" alt=""></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright-area">
+                    <p>©Copyright 2024 <a href="index.html">Artmart</a> | Design By <a href="https://www.egenslab.com/">Egens Lab</a></p>
+                </div>
+                <div class="footer-bottom-right">
+                    <ul>
+                        <li><a href="#">Support Center</a></li>
+                        <li><a href="terms-condition.html">Terms & Conditions</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!--  Main jQuery  -->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <!-- Popper and Bootstrap JS -->
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- Swiper slider JS -->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <!-- Waypoints JS -->
+    <script src="assets/js/waypoints.min.js"></script>
+    <!-- Counterup JS -->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <!-- Nice Select  JS -->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <!-- Fancybox  JS -->
+    <script src="assets/js/jquery.fancybox.min.js"></script>
+    <!-- Wow  JS -->
+    <script src="assets/js/wow.min.js"></script>
+    <!-- Marquee  JS -->
+    <script src="assets/js/jquery.marquee.min.js"></script>
+
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
